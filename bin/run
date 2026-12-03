@@ -3,7 +3,7 @@
 require_relative("../lib/runner")
 require "date"
 
-date = ARGV[0] || Time.new.localtime("-05:00").strftime("%Y/%d")
+date = ARGV[0] || Time.now.localtime("-05:00").strftime("%Y/%d")
 
 puts "Running code for #{date}:", nil
 
