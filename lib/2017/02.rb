@@ -8,7 +8,7 @@ solve!("The checksum by difference is:", checksum)
 checksum = ROWS.sum do |row|
   row.detect do |i|
     divisor = row.detect { |j| i != j && i % j == 0 }
-    break (i / divisor) if divisor
+    break i / divisor if divisor
   end
 end
 solve!("The checksum by division is:", checksum)

@@ -1,5 +1,3 @@
-require "set"
-
 def grid_to(input, &value_for)
   grid = {[0, 0] => 1}
   current = {x: 0, y: 0}
