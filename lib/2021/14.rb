@@ -8,7 +8,7 @@ CONVERSIONS = conversions.each_with_object({}) do |line, mappings|
 end.freeze
 
 def score_after(steps:)
-  pairs = BASE.each_cons(2).each_with_object(Hash.new(0)) { |pair, counts| counts[pair] += 1 }
+  pairs = BASE.each_cons(2).tally
 
   steps.times do
     pairs = pairs.each_with_object(Hash.new(0)) do |(k, v), updated|

@@ -1,5 +1,3 @@
-require "set"
-
 SCANS = INPUT.split("\n\n").map do |scan|
   _name, *coords = scan.split("\n")
   coords.map { |coord| coord.split(",").map(&:to_i) }

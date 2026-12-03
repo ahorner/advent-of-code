@@ -1,5 +1,3 @@
-require "set"
-
 class Coord < Struct.new(:x, :y)
   GROUP_LOCATIONS = [-1, 0, 1].product([-1, 0, 1]).freeze
 
