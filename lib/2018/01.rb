@@ -2,7 +2,6 @@ CHANGES = INPUT.split("\n").map(&:to_i)
 
 solve!("The final total frequency is:", CHANGES.sum)
 
-require "set"
 frequencies = Set.new
 frequency = 0
 

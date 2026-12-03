@@ -1,5 +1,3 @@
-require "set"
-
 COLLECTION_AREA = INPUT.split("\n").map(&:chars).freeze
 SIZE = COLLECTION_AREA.size
 

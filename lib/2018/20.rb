@@ -1,5 +1,3 @@
-require "set"
-
 class Room
   attr_accessor :neighbors
   attr_reader :position

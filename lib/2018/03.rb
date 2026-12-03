@@ -1,5 +1,3 @@
-require "set"
-
 MATCHER = /\#(?<id>\d+) @ (?<x>\d+),(?<y>\d+): (?<width>\d+)x(?<height>\d+)/
 
 Range.class_eval do
