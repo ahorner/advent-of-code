@@ -70,7 +70,7 @@ def a_value(program, i = program.length - 1, value = 0)
   return value if i < 0
 
   registers = REGISTERS.dup
-  value = value << 3
+  value <<= 3
 
   (value...(value + 8)).each do |j|
     registers[:A] = j
