@@ -1,5 +1,3 @@
-require "set"
-
 class Reaction
   attr_reader :base, :result
 

@@ -1,5 +1,3 @@
-require "set"
-
 class Map
   def initialize
     @cities = Set.new
