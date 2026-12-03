@@ -1,4 +1,3 @@
-require "set"
 require "matrix"
 
 ELVES = INPUT.split("\n").flat_map.with_index do |line, y|

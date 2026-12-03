@@ -1,5 +1,4 @@
 require "rb_heap"
-require "set"
 
 class Valve
   MATCHER = /Valve (?<id>[A-Z]+) has flow rate=(?<flow>\d+); tunnels? leads? to valves? (?<connections>[A-Z, ]+)/

@@ -1,5 +1,4 @@
 require "matrix"
-require "set"
 
 class Valley
   Blizzard = Struct.new(:position, :direction)
