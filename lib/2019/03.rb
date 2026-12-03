@@ -1,5 +1,3 @@
-require "set"
-
 WIRES = INPUT.split("\n").map { |instructions| instructions.split(",") }.freeze
 
 class Grid
