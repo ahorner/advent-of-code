@@ -1,5 +1,4 @@
 require "matrix"
-require "set"
 
 class Map
   MOVEMENTS = [Vector[0, -1], Vector[1, 0], Vector[0, 1], Vector[-1, 0]]

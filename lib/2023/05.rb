@@ -1,6 +1,6 @@
 Range = Data.define(:source_start, :destination_start, :length) do
   def source?(n)
-    source_start <= n && source_end >= n
+    n.between?(source_start, source_end)
   end
 
   def destination_for(n)

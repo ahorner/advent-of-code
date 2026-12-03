@@ -1,5 +1,3 @@
-require "set"
-
 WIRES = INPUT.split("\n").each_with_object(Hash.new { |h, k| h[k] = Set.new }) do |line, wires|
   component, connections = line.split(": ")
   components = connections.split(" ")

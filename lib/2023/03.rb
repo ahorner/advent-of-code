@@ -19,8 +19,8 @@ end
 
 Part = Data.define(:id, :row, :columns) do
   def adjacent_to?((x, y))
-    (row - 1 <= y && row + 1 >= y) &&
-      (columns[0] - 1 <= x && columns[-1] + 1 >= x)
+    y.between?(row - 1, row + 1) &&
+      columns[0] - 1 <= x && columns[-1] + 1 >= x
   end
 end
 

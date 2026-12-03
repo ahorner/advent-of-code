@@ -1,5 +1,3 @@
-require "set"
-
 UNIVERSE = INPUT.split("\n").flat_map.with_index do |line, y|
   line.chars.filter_map.with_index { |c, x| [x, y] if c == "#" }
 end
