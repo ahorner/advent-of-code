@@ -1,5 +1,3 @@
-require "set"
-
 OUTER_BAG_MATCHER = /^(?<color>.+) bags contain (?<contents>.+)\.$/
 EMPTY_BAG_MATCHER = /^no other bags$/
 INNER_BAG_MATCHER = /^(?<count>\d+) (?<color>.+) bags?/

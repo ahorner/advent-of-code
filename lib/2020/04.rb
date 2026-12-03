@@ -7,7 +7,7 @@ PASSPORTS = INPUT.split("\n\n").map do |data|
 end
 
 def between?(min, max)
-  ->(value) { value.to_i >= min && value.to_i <= max }
+  ->(value) { value.to_i.between?(min, max) }
 end
 
 REQUIRED_FIELDS = %w[byr iyr eyr hgt hcl ecl pid].freeze

@@ -1,5 +1,3 @@
-require "set"
-
 INSTRUCTION_MATCHER = /^(?<opcode>\w+) (?<value>\+?-?\d+)$/
 INSTRUCTIONS = INPUT.split("\n").map { |line| line.match(INSTRUCTION_MATCHER) }
 

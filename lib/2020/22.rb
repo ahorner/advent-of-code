@@ -1,5 +1,3 @@
-require "set"
-
 DECKS = INPUT.scan(/Player \d+:\n([\d\n]+)/).map { |(deck)| deck.split("\n").map(&:to_i) }.freeze
 
 def combat(decks, recursive: false)

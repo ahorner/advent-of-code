@@ -1,5 +1,3 @@
-require "set"
-
 PASS_MATCHER = /^(?<row>[FB]{7})(?<column>[LR]{3})$/
 
 def seat_id(boarding_pass)

@@ -3,7 +3,7 @@ LINES = INPUT.split("\n").map { |line| line.match(POLICY_MATCHER) }
 
 def valid_by_count?(line)
   count = line[:password].count(line[:char])
-  count >= line[:minimum].to_i && count <= line[:maximum].to_i
+  count.between?(line[:minimum].to_i, line[:maximum].to_i)
 end
 
 def valid_by_position?(line)
