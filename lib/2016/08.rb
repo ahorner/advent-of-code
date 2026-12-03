@@ -27,7 +27,7 @@ class Screen
 
   def render
     @height.times.map do |y|
-      @width.times.map { |x| (@pixels[[y, x]] ? "#" : ".") }.join
+      @width.times.map { |x| @pixels[[y, x]] ? "#" : "." }.join
     end.join("\n")
   end
 end

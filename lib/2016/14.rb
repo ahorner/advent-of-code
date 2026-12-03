@@ -30,7 +30,7 @@ class ScratchPad
     matches = generate(value).match(TRIPLE_MATCHER)
     return false unless matches
 
-    matcher = Regexp.new((matches[1]).to_s * 5)
+    matcher = Regexp.new(matches[1].to_s * 5)
     (1..1000).any? { |i| generate(value + i) =~ matcher }
   end
 
